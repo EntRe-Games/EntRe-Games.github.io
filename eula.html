@@ -34,6 +34,12 @@ video,.shot img,.map img{display:block;width:100%;height:auto;background:#0a0814
 .screen{position:relative;max-width:940px;margin:26px auto 8px;border:4px solid #0a0814;box-shadow:10px 10px 0 #ff2e88,-10px -10px 0 #00e5ff;aspect-ratio:16/9;background:#0a0814}
 .screen video,.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
 .screen button{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);white-space:nowrap;cursor:pointer;margin:0}
+html:has(.top){overflow-x:clip}
+.top{margin:-20px calc(50% - 50vw) 0;padding:0 max(28px,2vw);display:grid;grid-template-columns:clamp(300px,29vw,520px) minmax(0,1fr);gap:clamp(28px,5vw,96px);align-items:end;text-align:left}
+.hero .top h1 img{display:block;width:100%;max-width:none}.hero .top .tag{font-size:clamp(28px,2.5vw,42px);margin:8px 0 0 14px}
+.count{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;gap:8px}
+.count b{display:block;font:400 clamp(40px,4.4vw,76px)/1 Bangers,sans-serif;color:#d4ff00}.count li{font-size:clamp(14px,1.25vw,20px);line-height:1.25;white-space:nowrap}
+@media(min-width:1000px){body:has(.top) nav{justify-content:flex-end;padding-right:max(28px,2vw)}.top{margin-top:-76px}}
 .hint{text-align:center;font-size:14px;color:#b9b0d0;margin:18px 0 0}
 .step video{margin:0 0 12px;border:2px solid #0a0814}
 .doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:40px 0}
@@ -60,6 +66,8 @@ video,.shot img,.map img{display:block;width:100%;height:auto;background:#0a0814
 dialog{border:4px solid #d4ff00;background:#0a0814;color:#fffbf0;padding:0;width:min(94vw,1280px);max-height:94vh}dialog::backdrop{background:rgba(8,5,16,.9)}
 dialog .in>*{display:block;width:100%;max-height:78vh;object-fit:contain}
 dialog .bar{display:flex;gap:10px;align-items:center;padding:10px 14px}dialog .bar p{flex:1;margin:0}dialog .bar button{font:22px Bangers,sans-serif;background:#d4ff00;border:0;padding:4px 16px;cursor:pointer}
+@media(max-width:999px){.top{grid-template-columns:minmax(0,1fr);padding:0 20px;gap:22px}.hero .top h1 img{width:min(380px,88%)}}
+@media(max-width:560px){.top{margin-top:0}.count{flex-wrap:wrap;justify-content:flex-start;gap:12px 26px}.count li{font-size:16px}}
 @media(max-width:800px){.band .txt{position:static}.band{padding:40px 16px}.band .in,.band.flip .in{grid-template-columns:minmax(0,1fr)}.band.flip .pic{order:0}.band h2{font-size:38px}.screen{box-shadow:5px 5px 0 #ff2e88,-5px -5px 0 #00e5ff}.screen .btn{font-size:20px;bottom:12px;padding:6px 16px}.wall{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <nav aria-label="Pages"><a href="index.html">LOUDOUT</a><a href="features.html">FEATURES</a><a href="media.html">MEDIA</a><a href="presskit.html">PRESS</a><a href="privacy.html">PRIVACY</a><a href="eula.html">EULA</a><button id="still" type="button" hidden>Pause clips</button></nav>
