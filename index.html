@@ -25,21 +25,88 @@ blockquote{border-left:4px solid #ff2e88;margin:1em 0;padding:.2em 1em;color:#cf
 footer{border-top:2px solid #2a2440;margin-top:48px;padding-top:16px;font-size:14px;color:#a49dbb;text-align:center}
 code{overflow-wrap:anywhere}@media(max-width:600px){main{padding:16px 14px 48px}h1{font-size:36px}table,tbody,tr,td,th{display:block}th{display:none}tr{border:1px solid #3a3352;margin-bottom:10px}td{border:0}td:first-child{color:#d4ff00;font-weight:700}}
 nav{text-align:center;padding:12px;font-family:Bangers,sans-serif;font-size:20px}nav a{margin:0 12px;text-decoration:none}
+
+.full{max-width:none;padding:0}.wide{max-width:1200px;margin:0 auto;padding:32px 20px 64px}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:center;align-items:center}nav a{margin:0}nav a[aria-current]{color:#d4ff00}
+#still{font:700 14px Chakra,sans-serif;color:#fffbf0;background:none;border:2px solid #4a4268;padding:5px 12px;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid #d4ff00;outline-offset:3px}
+video,.shot img,.map img{display:block;width:100%;height:auto;background:#0a0814}
+.screen{position:relative;max-width:940px;margin:26px auto 8px;border:4px solid #0a0814;box-shadow:10px 10px 0 #ff2e88,-10px -10px 0 #00e5ff;aspect-ratio:16/9;background:#0a0814}
+.screen video,.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.screen button{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);white-space:nowrap;cursor:pointer;margin:0}
+.hint{text-align:center;font-size:14px;color:#b9b0d0;margin:18px 0 0}
+.step video{margin:0 0 12px;border:2px solid #0a0814}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:40px 0}
+.door{position:relative;display:block;border:3px solid #0a0814;box-shadow:6px 6px 0 #d4ff00;text-decoration:none;color:#fffbf0;overflow:hidden}
+.door+.door{box-shadow:6px 6px 0 #ff2e88}
+.door span{position:absolute;left:0;bottom:16px;background:#0a0814;color:#d4ff00;font:32px Bangers,sans-serif;padding:4px 20px}
+.band{padding:56px 20px}.band .in{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:center}
+.band .txt{position:sticky;top:28px;align-self:start}.hero h1 img{max-width:min(430px,80%)}.hero .tag{font-size:28px}.hero{padding:0}.band.flip .pic{order:-1}.band.flip .in{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.band h2{font-size:46px;line-height:1.02;margin:0 0 14px;color:#d4ff00;text-wrap:balance}.band p{margin:0 0 12px;max-width:58ch}
+.band .pic video,.band .pic img{border:4px solid #0a0814}.pic>*+*{margin-top:16px}
+.burst{--a:#e0218a;--b:#c4136f;background:repeating-conic-gradient(from 0deg at 72% 50%,var(--a) 0 9deg,var(--b) 9deg 18deg)}
+.burst.cy{--a:#0d8696;--b:#0a7482}
+.burst .txt{background:#0a0814;padding:26px 28px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 36px;margin:20px 0 0;padding:0;list-style:none}
+.modes li{padding:14px 0;border-top:2px solid #3a3352}.modes b{display:block;font:400 25px/1.1 Bangers,sans-serif;color:#d4ff00;letter-spacing:.02em}.modes i{font-style:normal;color:#00e5ff}
+.maps{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}.map{margin:0;position:relative;border:3px solid #0a0814}
+.map figcaption{position:absolute;left:0;bottom:0;background:#0a0814;font:20px Bangers,sans-serif;padding:2px 12px}
+.extra{columns:2 300px;column-gap:36px;padding-left:20px}.extra li{margin:0 0 10px;break-inside:avoid}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 26px}.tabs button{font:24px Bangers,sans-serif;padding:6px 20px;border:3px solid #0a0814;background:#2a2440;color:#fffbf0;cursor:pointer}
+.tabs button[aria-selected=true]{background:#d4ff00;color:#0a0814;box-shadow:4px 4px 0 #ff2e88}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}.wall[hidden]{display:none}
+.tile{display:block;padding:0;border:3px solid #0a0814;background:#1d1830;color:#fffbf0;font:700 15px Chakra,sans-serif;text-align:left;cursor:zoom-in;width:100%}
+.tile img,.tile video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.tile span{display:block;padding:9px 12px}.tile:hover{border-color:#d4ff00}
+dialog{border:4px solid #d4ff00;background:#0a0814;color:#fffbf0;padding:0;width:min(94vw,1280px);max-height:94vh}dialog::backdrop{background:rgba(8,5,16,.9)}
+dialog .in>*{display:block;width:100%;max-height:78vh;object-fit:contain}
+dialog .bar{display:flex;gap:10px;align-items:center;padding:10px 14px}dialog .bar p{flex:1;margin:0}dialog .bar button{font:22px Bangers,sans-serif;background:#d4ff00;border:0;padding:4px 16px;cursor:pointer}
+@media(max-width:800px){.band .txt{position:static}.band{padding:40px 16px}.band .in,.band.flip .in{grid-template-columns:minmax(0,1fr)}.band.flip .pic{order:0}.band h2{font-size:38px}.screen{box-shadow:5px 5px 0 #ff2e88,-5px -5px 0 #00e5ff}.screen .btn{font-size:20px;bottom:12px;padding:6px 16px}.wall{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
-<nav><a href="index.html">LOUDOUT</a><a href="presskit.html">PRESS</a><a href="privacy.html">PRIVACY</a><a href="eula.html">EULA</a></nav>
+<nav aria-label="Pages"><a href="index.html" aria-current="page">LOUDOUT</a><a href="features.html">FEATURES</a><a href="media.html">MEDIA</a><a href="presskit.html">PRESS</a><a href="privacy.html">PRIVACY</a><a href="eula.html">EULA</a><button id="still" type="button" hidden>Pause clips</button></nav>
 <main>
-<div class="hero"><img src="img/logo.png" alt="LOUDOUT!"><br><span class="tag">RECORD IT. FIRE IT.</span></div>
-<p style="text-align:center;font-size:20px">A loud, silly party shooter where <b>you make the gun sounds</b>. Record your voice or any noise, bind it to a weapon, and your friends in the match hear it. Louder sounds hit harder.</p>
-<div class="btns"><span class="btn soon">COMING TO STEAM</span><a class="btn off" href="presskit.html">PRESS KIT</a></div>
+<div class="hero"><h1 style="margin:0"><img src="img/logo.png" alt="LOUDOUT!"></h1><span class="tag">RECORD IT. FIRE IT.</span>
+<div class="screen"><video data-loop loop muted playsinline preload="none" poster="vid/teaser.jpg" src="vid/teaser.mp4" aria-label="Silent cut of the LOUDOUT trailer"></video><button id="sound" class="btn" type="button" data-id="Ee-SM7iqYNQ">WATCH WITH SOUND</button></div><p class="hint">The trailer loads from YouTube only when you press the button.</p></div>
+<p style="text-align:center;font-size:20px;max-width:760px;margin:20px auto">A loud, silly party shooter where <b>you make the gun sounds</b>. Record your voice or any noise, bind it to a weapon, and your friends in the match hear it. Louder sounds hit harder.</p>
+<div class="btns"><span class="btn soon">COMING TO STEAM</span><a class="btn alt" href="features.html">SEE THE FEATURES</a></div>
 <div class="steps">
-<div class="step"><b>1. RECORD IT</b><br>Your voice, your dog, your kettle. Or import any sound file. No mic needed.</div>
-<div class="step"><b>2. BIND IT</b><br>Fire, reload, kick, jump, die. Then wear your own face from a photo.</div>
-<div class="step"><b>3. FIRE IT</b><br>Loud shots are heavy and slow, quiet ones fast and light. Every gun talks back.</div>
+<div class="step"><video data-loop loop muted playsinline preload="none" width="960" height="540" poster="vid/sfx-record.jpg" src="vid/sfx-record.mp4" aria-label="Recording a sound in the SFX Library"></video><b>1. RECORD IT</b><br>Your voice, your dog, your kettle. Or import any sound file. No mic needed.</div>
+<div class="step"><video data-loop loop muted playsinline preload="none" width="960" height="540" poster="vid/loadout.jpg" src="vid/loadout.mp4" aria-label="Picking a character, skin and sounds in the loadout"></video><b>2. BIND IT</b><br>Fire, reload, kick, jump, die. Then wear your own face from a photo.</div>
+<div class="step"><video data-loop loop muted playsinline preload="none" width="960" height="540" poster="vid/fire-it.jpg" src="vid/fire-it.mp4" aria-label="A shot fired with a recorded sound"></video><b>3. FIRE IT</b><br>Loud shots are heavy and slow, quiet ones fast and light. Every gun talks back.</div>
 </div>
 <h2>13 RIVALS. 33 JUNK WEAPONS. 12 MAPS.</h2>
-<p style="text-align:center">6 versus modes, from Office Brawl to <b>Layoff Day</b>, where nobody gets hurt and everybody gets shoved off the roof. 2 co-op modes for 1 to 4 players. Bots when nobody is around. Over 240 skins to unlock. Press F8 to save your last 15 seconds as a clip.</p>
-<div class="shots"><img src="img/shot1.jpg" alt="Karaoke Kills triple kill"><img src="img/shot2.jpg" alt="Headshot in Picnic Panic"><img src="img/shot3.jpg" alt="Co-op Overtime headshot"></div>
+<p>6 versus modes for 2 to 8 players, 2 co-op modes for 1 to 4, and bots when nobody is around.</p>
+<div class="doors"><a class="door" href="features.html"><video data-loop loop muted playsinline preload="none" width="960" height="540" poster="vid/versus.jpg" src="vid/versus.mp4" aria-label="A match on the karaoke map"></video><span>FEATURES</span></a><a class="door" href="media.html"><video data-loop loop muted playsinline preload="none" width="960" height="540" poster="vid/coop.jpg" src="vid/coop.mp4" aria-label="A co-op wave"></video><span>MEDIA</span></a></div>
 
 </main>
-<footer>&copy; Ent-Re Games. LOUDOUT. No cookies, no trackers, no third-party fonts on this site.</footer>
+<footer>&copy; Ent-Re Games. LOUDOUT. No cookies, no trackers, no third-party fonts on this site. The trailer loads from YouTube only when you press play.</footer>
+<script>
+(function(){
+var clips=[].slice.call(document.querySelectorAll('video[data-loop]')),b=document.getElementById('still');
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function play(v){if(still||!v.dataset.seen)v.pause();else{var p=v.play();if(p)p.catch(function(){})}}
+function all(){clips.forEach(play);if(b){b.textContent=still?'Play clips':'Pause clips'}}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.dataset.seen=e.isIntersecting?'1':'';play(e.target)})},{threshold:.15});
+clips.forEach(function(v){v.muted=true;io.observe(v)});
+if(b){b.hidden=!clips.length;b.onclick=function(){still=!still;all()}}all();
+var t=document.getElementById('sound');
+if(t)t.onclick=function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+t.dataset.id+'?autoplay=1&rel=0';
+f.title='LOUDOUT trailer';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+var s=t.parentNode;s.textContent='';s.appendChild(f);f.focus()};
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+function show(id,focus){tabs.forEach(function(x){var on=x.id==='t-'+id;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;if(on&&focus)x.focus()})}
+if(tabs.length){tabs.forEach(function(x,i){x.onclick=function(){show(x.id.slice(2));history.replaceState(null,'','#'+x.id.slice(2))};
+x.onkeydown=function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d)show(tabs[(i+d+tabs.length)%tabs.length].id.slice(2),true)}});
+var h=location.hash.slice(1);show(document.getElementById('t-'+h)?h:tabs[0].id.slice(2))}
+var d=document.getElementById('big');if(!d)return;
+var box=d.querySelector('.in'),cap=d.querySelector('p'),list=[],at=0;
+function put(i){at=(i+list.length)%list.length;var x=list[at],m;
+if(x.dataset.big.slice(-3)==='mp4'){m=document.createElement('video');m.src=x.dataset.big;m.controls=m.loop=m.muted=m.playsInline=true;m.autoplay=!still}
+else{m=document.createElement('img');m.src=x.dataset.big;m.alt=x.dataset.cap}
+box.textContent='';box.appendChild(m);if(m.play&&!still){var p=m.play();if(p)p.catch(function(){})}cap.textContent=x.dataset.cap}
+document.querySelectorAll('.tile').forEach(function(x){x.onclick=function(){list=[].slice.call(x.parentNode.querySelectorAll('.tile'));put(list.indexOf(x));d.showModal()}});
+d.querySelector('.prev').onclick=function(){put(at-1)};d.querySelector('.next').onclick=function(){put(at+1)};d.querySelector('.shut').onclick=function(){d.close()};
+d.onclose=function(){box.textContent=''};d.onclick=function(e){if(e.target===d)d.close()};
+d.onkeydown=function(e){if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowRight')put(at+1);if(e.key==='ArrowLeft')put(at-1)};
+})();
+</script>
 </body></html>
